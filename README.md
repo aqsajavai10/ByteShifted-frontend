@@ -21,7 +21,7 @@ A modern, responsive landing page built with Next.js 13+, React 19, and Tailwind
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/byteshifted-landing-page.git
+git clone https://github.com/aqsajavai10/ByteShifted-frontend.git
 cd byteshifted-landing-page
 ```
 
@@ -72,17 +72,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to see the r
 - [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible components
 - [Lucide Icons](https://lucide.dev/) - Beautiful, consistent icons
 
-## 📂 Project Structure
 
-```
-/
-├── app/                  # App router directory
-│   ├── components/       # Reusable UI components
-│   ├── lib/              # Utility functions and constants
-│   └── page.tsx          # Home page
-├── public/               # Static files
-└── styles/               # Global styles
-```
 
 ## 🤝 Contributing
 
@@ -102,6 +92,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Tailwind CSS Documentation](https://tailwindcss.com/docs)
 - [Framer Motion Documentation](https://www.framer.com/motion/)
 
----
-
-Made with ❤️ by ByteShifted Team
